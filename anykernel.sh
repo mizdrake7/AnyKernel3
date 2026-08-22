@@ -4,14 +4,14 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=moonliT kernel for Redmi 13C/13R 5G and POCO M6 5G
+kernel.string=AirStorm kernel for Redmi 13C/13R 5G and POCO M6 5G
 do.devicecheck=1
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
 device.name1=air
-device.name2=
+device.name2=atmos
 device.name3=
 device.name4=
 device.name5=
