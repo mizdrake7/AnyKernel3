@@ -1,0 +1,6 @@
+# Optional out-of-tree Realtek modules if built into DIST
+rtl8188eu.ko
+8812au.ko
+rtl8812au.ko
+88x2bu.ko
+rtl88x2bu.ko

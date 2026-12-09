@@ -1,0 +1,20 @@
+# GPU OC (1072 MHz MT6835M), thermal fixes, and ZRAM (LZ4KD) modules to auto-load
+mtk-mbox.ko
+mtk_rpmsg_mbox.ko
+mtk_tinysys_ipi.ko
+pmic_lbat_service.ko
+pmic_lvsys_notify.ko
+mtk_mdpm.ko
+mtk_low_battery_throttling.ko
+mtk_dynamic_loading_throttling.ko
+mtk_pbm.ko
+mtk_battery_oc_throttling.ko
+mtk_bp_thl.ko
+gpueb.ko
+mtk_gpu_hal.ko
+mtk_gpufreq_wrapper.ko
+mtk_gpufreq_mt6835.ko
+board_temp.ko
+charger_cooling.ko
+zsmalloc.ko
+zram.ko
