@@ -1,0 +1,4 @@
+*.zip
+Image*
+zImage*
+nh_modules/
