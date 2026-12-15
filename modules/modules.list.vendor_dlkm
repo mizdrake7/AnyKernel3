@@ -1,5 +1,6 @@
-nt36528_spi.ko
-ft8057p_spi.ko
+nt36528a_spi.ko
+focaltech_spi.ko
+td4160_spi.ko
 simtray.ko
 cpumaxfreq.ko
 clk-dbg-mt6835.ko

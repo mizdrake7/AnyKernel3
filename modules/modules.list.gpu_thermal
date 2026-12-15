@@ -1,4 +1,4 @@
-# GPU OC (1072 MHz MT6835M), thermal fixes, and ZRAM (LZ4KD) modules to auto-load
+# GPU, thermal fixes, and ZRAM (LZ4KD) modules to auto-load
 mtk-mbox.ko
 mtk_rpmsg_mbox.ko
 mtk_tinysys_ipi.ko

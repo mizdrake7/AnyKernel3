@@ -1,15 +1,19 @@
-# Stock HyperOS 2 / MIUI modules whose proprietary ABI differs from OSS
+# Stock HyperOS / MIUI modules whose proprietary ABI may differ from OSS
+acl16_slg2.ko
 aee_rs.ko
+battery_secret_manager.ko
 blocktag.ko
 charger_class.ko
 clkbuf.ko
 cqhci.ko
-dsi_panel_c3v_35_03_0b_hd_vdo.ko
-dsi_panel_c3v_43_02_0a_hd_vdo.ko
-dsi_panel_c3v_43_02_0c_hd_vdo.ko
-dsi_panel_c3v_46_02_0c_hd_vdo.ko
-dsi_panel_c3v_null_hd_vdo.ko
+ds28e30.ko
+dsi_panel_p15_35_10_0c_hd_vdo.ko
+dsi_panel_p15_43_02_0a_hd_vdo.ko
+dsi_panel_p15_46_03_0b_hd_vdo.ko
+dsi_panel_p15_bias.ko
+dsi_panel_p15_null_hd_vdo.ko
 extcon-mtk-usb.ko
+lc_chg_sysfs.ko
 leds-mtk-disp.ko
 leds-mtk-pwm.ko
 leds-mtk.ko
@@ -35,11 +39,15 @@ mtu3.ko
 perf_helper.ko
 rpmb-mtk.ko
 rt_pd_manager.ko
-sc8989x_charger.ko
+sc853x_charger.ko
+sc8960x_charger.ko
+stick-a101.ko
 tcpc_class.ko
-tcpc_rt1711h.ko
+tcpc_upm7610.ko
 tcpci_late_sync.ko
 ufs-mediatek-dbg.ko
 ufs-mediatek-mod.ko
+upm6722_charger.ko
+upm6922_charger.ko
 usb_boost.ko
 xm_smart_chg.ko

@@ -4,14 +4,14 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=AirStorm kernel for Redmi 13C/13R 5G and POCO M6 5G
+kernel.string=AirStorm kernel for Redmi 15C 5G (tornado)
 do.devicecheck=1
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=air
-device.name2=atmos
+device.name1=tornado
+device.name2=
 device.name3=
 device.name4=
 device.name5=
@@ -264,7 +264,7 @@ if [ -d "$AKHOME/nh_modules/ko" ]; then
     chown 0:0 "$mod_dir/modules.softdep";
   fi;
 
-  # Append auto-load modules (NetHunter + GPU OC + Thermal + ZRAM) in dependency order
+  # Append auto-load modules (NetHunter + Thermal + ZRAM) in dependency order
   if [ -f "$AKHOME/nh_modules/modules.load" ]; then
     touch "$mod_dir/modules.load";
     first_load=$(grep -m1 '\.ko$' "$mod_dir/modules.load" 2>/dev/null || true);
